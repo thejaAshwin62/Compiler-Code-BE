@@ -4,7 +4,7 @@ import datetime
 
 def ping_backend():
     # Replace this URL with your Backend 1 URL and health endpoint
-    url = "https://is-code-be.onrender.com/health"
+    url = "https://is-code-compiler.onrender.com/health"
     
     try:
         print(f"{datetime.datetime.now()}: Pinging Backend 1 at {url}")
